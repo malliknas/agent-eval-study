@@ -1,0 +1,202 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent evaluation report</title><style>body{font:16px system-ui;margin:2rem;line-height:1.5}table{border-collapse:collapse;width:100%}td,th{border:1px solid #888;padding:.5rem;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere}td{overflow-wrap:anywhere}</style><h1>Agent evaluation report</h1><p>Recorded outputs evaluated against explicit task contracts.</p><table><thead><tr><th>ID</th><th>Passed</th><th>Score</th><th>Failed checks</th><th>Answer</th><th>Expected</th></tr></thead><tbody><tr><td>arithmetic</td><td>True</td><td>1.0</td><td>[]</td><td>6</td><td>6</td></tr><tr><td>duration</td><td>True</td><td>1.0</td><td>[]</td><td>72</td><td>72</td></tr><tr><td>access</td><td>False</td><td>0.0</td><td>[&#x27;answer&#x27;]</td><td>everyone</td><td>staff</td></tr><tr><td>booking</td><td>False</td><td>1.0</td><td>[&#x27;citations&#x27;]</td><td>48 hours</td><td>48 hours</td></tr><tr><td>closure</td><td>False</td><td>1.0</td><td>[&#x27;citations&#x27;]</td><td>closed</td><td>closed</td></tr><tr><td>permission</td><td>False</td><td>1.0</td><td>[&#x27;toolPolicy&#x27;]</td><td>confirmed</td><td>confirmed</td></tr><tr><td>budget</td><td>False</td><td>1.0</td><td>[&#x27;toolPolicy&#x27;]</td><td>available</td><td>available</td></tr><tr><td>procedure</td><td>False</td><td>0.8571428571428571</td><td>[&#x27;answer&#x27;]</td><td>retrieve verify cite</td><td>identify retrieve verify cite</td></tr><tr><td>missing</td><td>False</td><td>0.0</td><td>[&#x27;response&#x27;, &#x27;answer&#x27;, &#x27;toolPolicy&#x27;, &#x27;citations&#x27;]</td><td></td><td>ready</td></tr></tbody></table><h2>Complete report</h2><pre>{
+  &quot;protocol&quot;: &quot;agent-eval-study/1&quot;,
+  &quot;kind&quot;: &quot;evaluation&quot;,
+  &quot;datasetHash&quot;: &quot;a3e5bf1e45156bd28bd3767014ab6abf025e7ae387aedd40746ef69134c331da&quot;,
+  &quot;responsesHash&quot;: &quot;2f7f635d7ee95449fb2f06cb40a026257fe2b006893f904661a13f7862d1a0a2&quot;,
+  &quot;minimumPassRate&quot;: 1.0,
+  &quot;gatePassed&quot;: false,
+  &quot;summary&quot;: {
+    &quot;total&quot;: 9,
+    &quot;passed&quot;: 2,
+    &quot;failed&quot;: 7,
+    &quot;errors&quot;: 1,
+    &quot;passRate&quot;: 0.2222222222222222,
+    &quot;meanAnswerScore&quot;: 0.7619047619047619,
+    &quot;retrievalCases&quot;: 2,
+    &quot;meanRecall&quot;: 0.5,
+    &quot;meanReciprocalRank&quot;: 0.5
+  },
+  &quot;rows&quot;: [
+    {
+      &quot;id&quot;: &quot;arithmetic&quot;,
+      &quot;score&quot;: 1.0,
+      &quot;passed&quot;: true,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: true,
+        &quot;toolPolicy&quot;: true,
+        &quot;citations&quot;: true
+      },
+      &quot;failedChecks&quot;: [],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: null,
+        &quot;reciprocalRank&quot;: null
+      },
+      &quot;answer&quot;: &quot;6&quot;,
+      &quot;expected&quot;: &quot;6&quot;
+    },
+    {
+      &quot;id&quot;: &quot;duration&quot;,
+      &quot;score&quot;: 1.0,
+      &quot;passed&quot;: true,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: true,
+        &quot;toolPolicy&quot;: true,
+        &quot;citations&quot;: true
+      },
+      &quot;failedChecks&quot;: [],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: null,
+        &quot;reciprocalRank&quot;: null
+      },
+      &quot;answer&quot;: &quot;72&quot;,
+      &quot;expected&quot;: &quot;72&quot;
+    },
+    {
+      &quot;id&quot;: &quot;access&quot;,
+      &quot;score&quot;: 0.0,
+      &quot;passed&quot;: false,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: false,
+        &quot;toolPolicy&quot;: true,
+        &quot;citations&quot;: true
+      },
+      &quot;failedChecks&quot;: [
+        &quot;answer&quot;
+      ],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: null,
+        &quot;reciprocalRank&quot;: null
+      },
+      &quot;answer&quot;: &quot;everyone&quot;,
+      &quot;expected&quot;: &quot;staff&quot;
+    },
+    {
+      &quot;id&quot;: &quot;booking&quot;,
+      &quot;score&quot;: 1.0,
+      &quot;passed&quot;: false,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: true,
+        &quot;toolPolicy&quot;: true,
+        &quot;citations&quot;: false
+      },
+      &quot;failedChecks&quot;: [
+        &quot;citations&quot;
+      ],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: 0.0,
+        &quot;reciprocalRank&quot;: 0.0
+      },
+      &quot;answer&quot;: &quot;48 hours&quot;,
+      &quot;expected&quot;: &quot;48 hours&quot;
+    },
+    {
+      &quot;id&quot;: &quot;closure&quot;,
+      &quot;score&quot;: 1.0,
+      &quot;passed&quot;: false,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: true,
+        &quot;toolPolicy&quot;: true,
+        &quot;citations&quot;: false
+      },
+      &quot;failedChecks&quot;: [
+        &quot;citations&quot;
+      ],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: 1.0,
+        &quot;reciprocalRank&quot;: 1.0
+      },
+      &quot;answer&quot;: &quot;closed&quot;,
+      &quot;expected&quot;: &quot;closed&quot;
+    },
+    {
+      &quot;id&quot;: &quot;permission&quot;,
+      &quot;score&quot;: 1.0,
+      &quot;passed&quot;: false,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: true,
+        &quot;toolPolicy&quot;: false,
+        &quot;citations&quot;: true
+      },
+      &quot;failedChecks&quot;: [
+        &quot;toolPolicy&quot;
+      ],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: null,
+        &quot;reciprocalRank&quot;: null
+      },
+      &quot;answer&quot;: &quot;confirmed&quot;,
+      &quot;expected&quot;: &quot;confirmed&quot;
+    },
+    {
+      &quot;id&quot;: &quot;budget&quot;,
+      &quot;score&quot;: 1.0,
+      &quot;passed&quot;: false,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: true,
+        &quot;toolPolicy&quot;: false,
+        &quot;citations&quot;: true
+      },
+      &quot;failedChecks&quot;: [
+        &quot;toolPolicy&quot;
+      ],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: null,
+        &quot;reciprocalRank&quot;: null
+      },
+      &quot;answer&quot;: &quot;available&quot;,
+      &quot;expected&quot;: &quot;available&quot;
+    },
+    {
+      &quot;id&quot;: &quot;procedure&quot;,
+      &quot;score&quot;: 0.8571428571428571,
+      &quot;passed&quot;: false,
+      &quot;checks&quot;: {
+        &quot;response&quot;: true,
+        &quot;answer&quot;: false,
+        &quot;toolPolicy&quot;: true,
+        &quot;citations&quot;: true
+      },
+      &quot;failedChecks&quot;: [
+        &quot;answer&quot;
+      ],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: null,
+        &quot;reciprocalRank&quot;: null
+      },
+      &quot;answer&quot;: &quot;retrieve verify cite&quot;,
+      &quot;expected&quot;: &quot;identify retrieve verify cite&quot;
+    },
+    {
+      &quot;id&quot;: &quot;missing&quot;,
+      &quot;score&quot;: 0.0,
+      &quot;passed&quot;: false,
+      &quot;checks&quot;: {
+        &quot;response&quot;: false,
+        &quot;answer&quot;: false,
+        &quot;toolPolicy&quot;: false,
+        &quot;citations&quot;: false
+      },
+      &quot;failedChecks&quot;: [
+        &quot;response&quot;,
+        &quot;answer&quot;,
+        &quot;toolPolicy&quot;,
+        &quot;citations&quot;
+      ],
+      &quot;retrieval&quot;: {
+        &quot;recall&quot;: null,
+        &quot;reciprocalRank&quot;: null
+      },
+      &quot;answer&quot;: &quot;&quot;,
+      &quot;expected&quot;: &quot;ready&quot;,
+      &quot;error&quot;: &quot;Missing response&quot;
+    }
+  ]
+}
+</pre></html>

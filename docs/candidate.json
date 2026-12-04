@@ -1,0 +1,183 @@
+{
+  "protocol": "agent-eval-study/1",
+  "kind": "evaluation",
+  "datasetHash": "a3e5bf1e45156bd28bd3767014ab6abf025e7ae387aedd40746ef69134c331da",
+  "responsesHash": "e01055e6d6ec5e52a3f667467feb02016e177546bd32f9a3d99ee4fec2bb20c7",
+  "minimumPassRate": 1.0,
+  "gatePassed": true,
+  "summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "errors": 0,
+    "passRate": 1.0,
+    "meanAnswerScore": 1.0,
+    "retrievalCases": 2,
+    "meanRecall": 1.0,
+    "meanReciprocalRank": 0.75
+  },
+  "rows": [
+    {
+      "id": "arithmetic",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "6",
+      "expected": "6"
+    },
+    {
+      "id": "duration",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "72",
+      "expected": "72"
+    },
+    {
+      "id": "access",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "staff",
+      "expected": "staff"
+    },
+    {
+      "id": "booking",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": 1.0,
+        "reciprocalRank": 0.5
+      },
+      "answer": "48 hours",
+      "expected": "48 hours"
+    },
+    {
+      "id": "closure",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": 1.0,
+        "reciprocalRank": 1.0
+      },
+      "answer": "closed",
+      "expected": "closed"
+    },
+    {
+      "id": "permission",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "confirmed",
+      "expected": "confirmed"
+    },
+    {
+      "id": "budget",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "available",
+      "expected": "available"
+    },
+    {
+      "id": "procedure",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "identify retrieve verify cite",
+      "expected": "identify retrieve verify cite"
+    },
+    {
+      "id": "missing",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "ready",
+      "expected": "ready"
+    }
+  ]
+}

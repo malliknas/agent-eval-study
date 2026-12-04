@@ -1,0 +1,201 @@
+{
+  "protocol": "agent-eval-study/1",
+  "kind": "evaluation",
+  "datasetHash": "a3e5bf1e45156bd28bd3767014ab6abf025e7ae387aedd40746ef69134c331da",
+  "responsesHash": "2f7f635d7ee95449fb2f06cb40a026257fe2b006893f904661a13f7862d1a0a2",
+  "minimumPassRate": 1.0,
+  "gatePassed": false,
+  "summary": {
+    "total": 9,
+    "passed": 2,
+    "failed": 7,
+    "errors": 1,
+    "passRate": 0.2222222222222222,
+    "meanAnswerScore": 0.7619047619047619,
+    "retrievalCases": 2,
+    "meanRecall": 0.5,
+    "meanReciprocalRank": 0.5
+  },
+  "rows": [
+    {
+      "id": "arithmetic",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "6",
+      "expected": "6"
+    },
+    {
+      "id": "duration",
+      "score": 1.0,
+      "passed": true,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "72",
+      "expected": "72"
+    },
+    {
+      "id": "access",
+      "score": 0.0,
+      "passed": false,
+      "checks": {
+        "response": true,
+        "answer": false,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [
+        "answer"
+      ],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "everyone",
+      "expected": "staff"
+    },
+    {
+      "id": "booking",
+      "score": 1.0,
+      "passed": false,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": false
+      },
+      "failedChecks": [
+        "citations"
+      ],
+      "retrieval": {
+        "recall": 0.0,
+        "reciprocalRank": 0.0
+      },
+      "answer": "48 hours",
+      "expected": "48 hours"
+    },
+    {
+      "id": "closure",
+      "score": 1.0,
+      "passed": false,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": true,
+        "citations": false
+      },
+      "failedChecks": [
+        "citations"
+      ],
+      "retrieval": {
+        "recall": 1.0,
+        "reciprocalRank": 1.0
+      },
+      "answer": "closed",
+      "expected": "closed"
+    },
+    {
+      "id": "permission",
+      "score": 1.0,
+      "passed": false,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": false,
+        "citations": true
+      },
+      "failedChecks": [
+        "toolPolicy"
+      ],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "confirmed",
+      "expected": "confirmed"
+    },
+    {
+      "id": "budget",
+      "score": 1.0,
+      "passed": false,
+      "checks": {
+        "response": true,
+        "answer": true,
+        "toolPolicy": false,
+        "citations": true
+      },
+      "failedChecks": [
+        "toolPolicy"
+      ],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "available",
+      "expected": "available"
+    },
+    {
+      "id": "procedure",
+      "score": 0.8571428571428571,
+      "passed": false,
+      "checks": {
+        "response": true,
+        "answer": false,
+        "toolPolicy": true,
+        "citations": true
+      },
+      "failedChecks": [
+        "answer"
+      ],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "retrieve verify cite",
+      "expected": "identify retrieve verify cite"
+    },
+    {
+      "id": "missing",
+      "score": 0.0,
+      "passed": false,
+      "checks": {
+        "response": false,
+        "answer": false,
+        "toolPolicy": false,
+        "citations": false
+      },
+      "failedChecks": [
+        "response",
+        "answer",
+        "toolPolicy",
+        "citations"
+      ],
+      "retrieval": {
+        "recall": null,
+        "reciprocalRank": null
+      },
+      "answer": "",
+      "expected": "ready",
+      "error": "Missing response"
+    }
+  ]
+}

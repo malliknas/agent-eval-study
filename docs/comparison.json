@@ -1,0 +1,17 @@
+{
+  "protocol": "agent-eval-study/1",
+  "kind": "comparison",
+  "total": 9,
+  "regressions": [],
+  "improvements": [
+    "access",
+    "booking",
+    "budget",
+    "closure",
+    "missing",
+    "permission",
+    "procedure"
+  ],
+  "maxRegressions": 0,
+  "gatePassed": true
+}
