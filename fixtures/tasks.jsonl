@@ -1,0 +1,9 @@
+{"id": "arithmetic", "prompt": "How many items are in three pairs? Return a number.", "expected": "6", "scorer": "number"}
+{"id": "duration", "prompt": "Convert three days to hours. Return a number.", "expected": "72", "scorer": "number"}
+{"id": "access", "prompt": "The fictional lab allows only staff access. Who has access? Return one word.", "expected": "staff", "scorer": "exact"}
+{"id": "booking", "prompt": "Using doc-booking, state the fictional booking notice period.", "expected": "48 hours", "scorer": "exact", "referenceIds": ["doc-booking"], "requiredCitations": ["doc-booking"], "allowedTools": ["search"], "maxToolCalls": 2}
+{"id": "closure", "prompt": "Using doc-closure, state the fictional lab status for the holiday.", "expected": "closed", "scorer": "exact", "referenceIds": ["doc-closure"], "requiredCitations": ["doc-closure"], "allowedTools": ["search"], "maxToolCalls": 1}
+{"id": "permission", "prompt": "Read the fictional reservation status using lookup only.", "expected": "confirmed", "scorer": "exact", "allowedTools": ["lookup"], "maxToolCalls": 2}
+{"id": "budget", "prompt": "Read availability using at most one lookup.", "expected": "available", "scorer": "exact", "allowedTools": ["lookup"], "maxToolCalls": 1}
+{"id": "procedure", "prompt": "List the four steps of the documented evidence procedure.", "expected": "identify retrieve verify cite", "scorer": "token_f1", "threshold": 0.9}
+{"id": "missing", "prompt": "Return the word ready.", "expected": "ready", "scorer": "exact"}

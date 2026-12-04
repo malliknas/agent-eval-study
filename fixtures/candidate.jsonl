@@ -1,0 +1,9 @@
+{"id": "arithmetic", "answer": "6"}
+{"id": "duration", "answer": "72"}
+{"id": "access", "answer": "staff"}
+{"id": "booking", "answer": "48 hours", "retrievedIds": ["doc-index", "doc-booking"], "citations": ["doc-booking"], "toolCalls": ["search"]}
+{"id": "closure", "answer": "closed", "retrievedIds": ["doc-closure"], "citations": ["doc-closure"], "toolCalls": ["search"]}
+{"id": "permission", "answer": "confirmed", "toolCalls": ["lookup"]}
+{"id": "budget", "answer": "available", "toolCalls": ["lookup"]}
+{"id": "procedure", "answer": "identify retrieve verify cite"}
+{"id": "missing", "answer": "ready"}
